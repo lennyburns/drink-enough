@@ -1,0 +1,6 @@
+Drink Enough: App-Paket (8 Dateien, alle in einem Ordner)
+
+Alle Dateien (nicht das Zip) in ein GitHub-Repository hochladen,
+dann unter Settings > Pages "Deploy from a branch" > main / (root) aktivieren.
+Danach die Adresse https://DEIN-NAME.github.io/REPO-NAME/ auf dem Handy öffnen
+und über Teilen > "Zum Home-Bildschirm" ablegen.
