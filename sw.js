@@ -1,6 +1,6 @@
 /* Drink Enough: einfacher Offline-Cache (Stale-while-revalidate). */
-var CACHE = 'drink-enough-v1';
-var CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
+var CACHE = 'drink-enough-v2';
+var CORE = ['./', './index.html', './manifest.webmanifest', './icon-v2-192.png', './icon-v2-512.png', './touch-v2.png'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(CORE); }).then(function () { return self.skipWaiting(); }));
 });
